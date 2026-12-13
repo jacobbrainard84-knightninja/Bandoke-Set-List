@@ -1,2 +1,311 @@
-# Bandoke-Set-List
-Bandoke Set List - song list
+# Bandoke Set List
+
+- 1979 - Smashing Pumpkins
+- 23 - Chayce Beckham
+- 24k Magic - Bruno Mars
+- 9 To 5 - Dolly Parton
+- Ænima - Tool
+- Aerials - System Of A Down
+- Africa - Toto
+- Ain’t It Fun - Paramore
+- Ain’t No Rest - Cage The Elephant
+- All I Wanna Do Is Make Love To You - Heart
+- All I Wanted - Paramore
+- All The Small Things - Blink 182
+- Amarillo By Morning - George Strait
+- Amber – 311
+- A Natural Woman (You Make Me Feel Like) - Aretha Franklin
+- And It Stoned Me - Van Morrison
+- Ants Marching - Dave Matthews
+- Any Man Of Mine - Shania Twain
+- Are You Gonna Be My Girl - Jet
+- Baby Come Back - Player
+- Baby Got Back - Sir Mix A Lot
+- Badfish - Sublime
+- Bad Guy - Billie Eillish
+- Bad Romance - Lady Gaga
+- Basket Case - Green Day
+- Before He Cheats - Carrie Underwood
+- Black Hole Sun - Soundgarden
+- Black Horse Tree - KT Tunstall
+- Black Velvet - Alannah Myles
+- Blister In The Sun - Violent Femmes
+- Blue Bayou - Linda Ronstadt
+- Bodies - Drowning Pool
+- Boondocks - Little Big Town
+- Born To Be Wild - Steppenwolf
+- Breakdown - Tom Petty
+- Break Stuff - Limp Bizkit
+- Brick By Boring Brick – Paramore
+- Bring Me To Life - Evanescence
+- Broken - Seether & Amy Lee
+- Brown Eyed Girl - Van Morrison
+- Bulls On Parade - Rage
+- Call Me When Y Sober - Evanescence
+- Can’t Help Falling In Love - Elvis
+- Casey Jones - Grateful Dead
+- Chasing Cars - Snow Patrol
+- Chattahoochie - Alan Jackson
+- Chicken Fried - Zac Brown
+- Choosin’ Texas - Ella Langley
+- Chop Suey - System Of A Down
+- Clint Eastwood - Gorillaz
+- Comedown - Bush
+- Comfortably Numb - Pink Floyd
+- Copperhead Road - Steve Earl
+- Crazy - Gnarls Barkley
+- Crazy Bitch - Buckcherry
+- Crazy Little Thing Called Love - Queen
+- Creep - Radiohead
+- Crushcrushcrush - Paramore
+- Cumbersome - Seven Mary Three
+- Dance The Night - Dua Lipa
+- Dancing Queen - ABBA
+- Danger Zone - Kenny Loggins
+- Decode – Paramore
+- Dirt On My Boots - Jon Pardi
+- Dirty Little Secret - American Rejects
+- Dirty Work - Steely Dan
+- Don’t Speak - No Doubt
+- Don’t Stop Believin - Journey
+- Don’t You - Simple Minds
+- Donttrustme - 3OH!3
+- Doses & Mimosas - Cherub
+- Dragula - Rob Zombie
+- Dream On - Aerosmith
+- Dreams - Fleetwood Mac
+- Drift Away - Dobie Gray
+- Drive - Incubus
+- Du Hast - Rammstein
+- Easy - The Commodores
+- Enjoy The Silence - Depeche Mode
+- Enter Sandman - Metallica
+- Espresso - Sabrina Carpenter
+- Even Flow - Pearl Jam
+- Everybody Wants To Rule The World - Tears For Fears
+- Exs & Ohs - Elle King
+- Family Tradition - Hank Williams Jr.
+- Fancy - Reba
+- Fell On Black Days - Soundgarden
+- Fences - Paramore
+- Fight For Your Right - Beastie Boys
+- Fishin In The Dark - Nitty Gritty Dirt Band
+- Flowers - Miley Cyrus
+- Folsom Prison Blues - Johnny Cash
+- Footloose - Kenny Loggins
+- Forgot About Dre - Dre & Eminem
+- Free Fallin’ - Tom Petty
+- Friends In Low Places - Garth Brooks
+- Fuck You - Cee Lo Green
+- Gay Bar - Electric Six
+- Gin & Juice - Snoop & Dr Dre
+- Girl Crush - Little Big Town
+- Girls Have Just Wanna Have Fun - Cyndi Lauper
+- Give It To Me Baby - Rick James
+- Give Me One Reason - Tracy Chapman
+- Gold Dust Woman - Fleetwood Mac
+- Gone Away - Offspring
+- Good - Better Than Ezra
+- Good As Hell - Lizzo
+- Good Kisser - Lake Street Dive
+- Go Your Own Way - Fleetwood Mac
+- Hard Times - Paramore
+- Have You Ever Seen The Rain - CCR
+- Heart Shaped Box - Nirvana
+- Heat Waves - Glass Animals
+- Help - Beatles
+- Hey Bulldog - Beatles
+- Hey Ya! - OutKast
+- Higher - Creed
+- Hit Me Best Shot - Pat Benatar
+- Hold On - Wilson Phillips
+- Hollaback Girl - Gwen Stefani
+- Home Sweet Home - Motley Crüe
+- Hooked On A Feeling - Blues Swede
+- Hotel California - Eagles
+- How To Save A Life - The Fray
+- How You Remind Me - Nickelback
+- Hunger Strike - Temple Of The Dog
+- Hungry Like The Wolf - Duran Duran
+- I Am The Highway - Audioslave
+- I Believe In A Thing Called Love - Darkness
+- If I Ain’t Got You - Alicia Keys
+- If I Could Turn Back Time - Cher
+- If It Makes You Happy - Sheryl Crow
+- I Had Some Help - Post Malone
+- I’ll Be - Edwin McCain
+- I Love It - Icona Pop
+- I Love Rock & Roll - Joan Jett
+- Imagine - John Lennon
+- I’m Like A Bird - Nelly Furtado
+- Immigrant Song - Led Zeppelin
+- I’m Not Okay - My Chemical Romance
+- I’m Yours - Jason Mraz
+- I Need A Dolla - Aloe Blacc
+- Interstate Love Song - Stone Temple Pilots
+- In The End - Linkin Park
+- In The Meantime - Spacehog
+- Ironic - Alanis Morissette
+- Island In the Sun - Weezer
+- It Wasn’t Me - Shaggy
+- I Wanna Dance With Somebody - Whitney Houston
+- I Want It That Way - Backstreet Boys
+- I Will Survive - Gloria Gaynor
+- I Won’t Back Down - Tom Petty
+- Jeremy - Pearl Jam
+- Jessie’s Girl - Rick Springfield
+- Joker - Steve Miller Band
+- Juicy - Notorious B.I.G.
+- Killing In The Name - Rage Against The Machine
+- Killing Me Softly - Fugees
+- Let It Whip - Dazz Band
+- Let’s Dance - David Bowie
+- Levitating - Dua Lipa
+- Like A Stone - Audioslave
+- Lips Of An Angel - Hinder
+- Locked Out Of Heaven - Bruno Mars
+- Lose Control - Teddy Swims
+- Lovefool - Cardigans
+- Madness – Muse
+- Mama’s Broken Heart - Miranda Lambert
+- Man I Need - Olivia Dean
+- Man In The Box - Alice In Chains
+- Mary Jane’s Last Dance - Tom Petty
+- Me & Bobby McGee - Janis Joplin
+- Misery Business - Paramore
+- Miss You - Blink 182
+- Monster - Paramore
+- Mother - Danzig
+- Mr. Brightside - Killers
+- My House - Flo Rida
+- My Immortal - Evanescence
+- My Life - Billy Joel
+- My Own Worst Enemy - Lit
+- Neon Moon - Brooks & Dunn
+- Never Been Any Reason - Head East
+- Nice & Slow - Usher
+- No Excuses - Alice In Chains
+- No Scrubs - TLC
+- Nothing’s Gonna Stop Us – Starship
+- Nuthin’ But A “G” Thang - Snoop Dogg & Dr. Dre
+- Nutshell - Alice In Chains
+- Ob La Di Ob La Da - Beatles
+- Ocean Avenue - Yellowcard
+- Old Time Rock & Roll - Bob Seger
+- One Last Breath - Creed
+- One Step Closer - Linkin Park
+- Our Song - Taylor Swift
+- Paper Planes - M.I.A.
+- Paris - Grace Potter
+- Party In The USA - Miley Cyrus
+- Picture - Kid Rock & Cheryl Crow
+- Pink Pony Club - Chappell Roan
+- Plush - Stone Temple Pilots
+- Pony - Ginuwine
+- Possum Kingdom - Toadies
+- Pour Some Sugar - Def Leppard
+- Put Your Records On - Corrine Bailey Rae
+- Radioactive - Imagine Dragons
+- Ready For Love - Bad Company
+- Rebel Yell - Billy Idol
+- Refugee - Tom Petty
+- Return Of The Mack - Mark Morrison
+- Rich Girl - Hall & Oates
+- Ride - Twenty One Pilots
+- Ride Like Wind - Christopher Cross
+- Rikki Don’t Lose That Number - Steely Dan
+- Ripple - Grateful Dead
+- Rock & Roll - Led Zeppelin
+- Rock Your Body - Justin Timberlake
+- Rolling In The Deep - Adele
+- Rooster - Alice In Chains
+- Roses - OutKast
+- Royals - Lorde
+- Runaround Sue - Dion
+- Santeria - Sublime
+- Save A Horse - Big & Rich
+- Say It Ain’t So - Weezer
+- Self Esteem - Offspring
+- Semi Charmed Life - 3rd Eye Blind
+- Separate Ways - Journey
+- Seven Nation Army - White Stripes
+- Sex On Fire Kings Of Leon
+- Shallow - Lady Gaga & Bradley Cooper
+- She’s In Love With The Boy - Trisha Yearwood
+- She Will Be Loved - Maroon 5
+- Shoop - Salt N Peppa
+- Shut Up & Dance - Walk The Moon
+- Silent Lucidity - Queensryche
+- Silver Springs - Fleetwood Mac
+- Sister Christian - Night Ranger
+- Sittin Dock Of The Bay - Otis Redding
+- Smells Like Teen Spirit - Nirvana
+- Smoke Two Joints - Sublime
+- S.O.B. - Nathaniel Rateliff
+- Sober - Tool
+- Sold! - John Michael Montgomery
+- Some Kind Of Wonderful - Grand Funk
+- Somethin To Talk About - Bonnie Raitt
+- Song 2 – Blur
+- Son Of A Preacher Man - Dusty Springfield
+- Soul Man - Blues Brothers
+- So What - Pink
+- Spiderwebs - No Doubt
+- Stacy’s Mom - Fountains Of Wayne
+- Still Into You - Paramore
+- Stray Cat Strut - Stray Cats
+- Stressed Out - Twenty One Pilots
+- Sugar We’re Goin Down - Fall Out Boy
+- Sweet Caroline - Neil Diamond
+- Sweet Child - Guns & Roses
+- Tainted Love - Soft Cell
+- Take A Picture - Filter
+- Take On Me - Aha!
+- Tarzan Boy - Baltimora
+- Teenage Dirtbag - Wheatus
+- Tennessee Whiskey - Chris Stapleton
+- The Middle - Jimmy Eat World
+- The Kill - 30 Seconds To Mars
+- The Only Exception - Paramore
+- These Boots - Nancy Sinatra
+- This Is How We Do It - Montell Jordan
+- Tomorrow - Silverchair
+- Too Close - Next
+- Toxic - Britney Spears
+- Tribute - Tenacious D
+- Truth Hurts - Lizzo
+- Umbrella - Rihanna
+- Under the Bridge - RHCP
+- Unholy - Sam Smith
+- Valerie - Amy Winehouse
+- Vienna - Billy Joel
+- Walkin’ After Midnight - Patsy Cline
+- Walking In Memphis - Marc Cohn
+- Wannabe - Spice Girls
+- War Pigs - Black Sabbath
+- Weak - SWV
+- We Belong - Pat Benatar
+- Weren’t For The Wind - Ella Langley
+- What Goes Around - Justin Timberlake
+- What I Got - Sublime
+- What’s Up - 4 Non Blondes
+- Whip It - Devo
+- White Rabbit - Jefferson Airplane
+- Wicked Game - Chris Isaak
+- Wish I Knew You - Revivalists
+- Wish You Were Here - Pink Floyd
+- Without Me - Eminem
+- Would? - Alice In Chains
+- Wrecking Ball - Miley Cyrus
+- Yellow - Coldplay
+- Yellow Ledbetter - Pearl Jam
+- You & I - Lady Gaga
+- You Don’t Know How It Feels - Tom Petty
+- You Got Lucky - Tom Petty
+- You Make Me Feel Like Dancing - Leo Sayer
+- You Make My Dreams – Hall & Oates
+- You Oughta Know - Alanis Morissette
+- Your Man - Josh Turner
+- Zero - Smashing Pumpkins
+- Zombie - Cranberries
+- Zoot Suit Riot - Cherry Poppin Daddies
